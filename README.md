@@ -4,7 +4,7 @@
 > **维护状态：不再维护（2026-12-19）**
 >
 > 本项目已停止功能更新和安全修复，Issue 和 PR 可能不会处理。
-> 推荐转到[ADOFAI-RhythmHint]([链接](https://github.com/xiaoming6680/ADOFAI-RhythmHint)) 项目。如需继续使用，请自行 fork 维护。
+> 推荐转到[ADOFAI-RhythmHint](https://github.com/xiaoming6680/ADOFAI-RhythmHint) 项目。如需继续使用，请自行 fork 维护。
 
 
 > **A Dance of Fire and Ice（冰与火之舞）的 4K 下落式辅助读谱 mod。**
